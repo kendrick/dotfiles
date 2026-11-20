@@ -26,10 +26,11 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/blader/humanizer.git",
       "skillPath": "SKILL.md",
-      "skillFolderHash": "b48c832f0f809c1b5658edbb838c2521b72f2413",
+      "skillFolderHash": "a32f24407364c74c812b43c15926d638bee1e072",
       "pluginName": "humanizer",
       "installedAt": "2026-05-27T13:07:25.759Z",
-      "updatedAt": "2026-11-11T19:57:51.856Z"
+      "updatedAt": "2026-11-20T16:18:23.616Z",
+      "commit": "a32f24407364c74c812b43c15926d638bee1e072"
     },
     "systematic-debugging": {
       "source": "obra/superpowers",
@@ -181,10 +182,10 @@
       "sourceUrl": "https://github.com/pbakaus/impeccable.git",
       "ref": "main",
       "skillPath": ".claude/skills/impeccable/SKILL.md",
-      "skillFolderHash": "386a1de8d69cd10d46f327af8194251e6b0a9f67",
+      "skillFolderHash": "54847e1e891cecd8d1e7e54ce2002fe5a7c27d3a",
       "installedAt": "2026-05-28T22:41:05.138Z",
-      "updatedAt": "2026-11-16T23:22:07.962Z",
-      "commit": "d41d9860b0094dcb68030657da63461212835aaa"
+      "updatedAt": "2026-11-20T16:18:26.021Z",
+      "commit": "b49177d32788f2dc585c42831d845dacf1ebed2c"
     },
     "doc-coauthoring": {
       "source": "anthropics/skills",
@@ -522,10 +523,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/kendrick/skills.git",
       "skillPath": "inbox-to-memory/SKILL.md",
-      "skillFolderHash": "21726a27d91a32c9c5d89c5d2da938ae44e91632",
+      "skillFolderHash": "cd7da2abd6a6accc4d1151b2deba2886884538c6",
       "installedAt": "2026-07-10T21:06:31.566Z",
-      "updatedAt": "2026-11-18T15:36:29.849Z",
-      "commit": "b1dcabce1ba8adf828f0c2a9b6103f46ff26e244"
+      "updatedAt": "2026-11-20T16:18:27.207Z",
+      "commit": "eadf1e19321142315acb7b8c813e2496d4679c0d"
     },
     "readme-coauthorship": {
       "source": "kendrick/skills",
@@ -605,10 +606,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/cathrynlavery/diagram-design.git",
       "skillPath": "skills/diagram-design/SKILL.md",
-      "skillFolderHash": "cde001a0341ed67e818207c4e3f06d4727a42cde",
+      "skillFolderHash": "ed58ce288b23b5fc2f26b57e91c794088cc557bd",
       "installedAt": "2026-09-01T15:52:28.176Z",
-      "updatedAt": "2026-11-16T16:15:23.787Z",
-      "commit": "f6db0decea96de66b901331a0f79a8d4b147ebae"
+      "updatedAt": "2026-11-20T16:18:38.481Z",
+      "commit": "d74d8c2d0c78a9e1efd43137f6a9a51182a8b5f0"
     },
     "ask-matt": {
       "source": "mattpocock/skills",
@@ -744,10 +745,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/kendrick/skills.git",
       "skillPath": "work-issue/SKILL.md",
-      "skillFolderHash": "4d7fd3636cdb0f7dfa1fad7b66a713c3c04c2672",
+      "skillFolderHash": "1d0e01efa4fda139ed7d01fdcee370da7ba05157",
       "installedAt": "2026-09-18T01:38:20.355Z",
-      "updatedAt": "2026-11-18T15:36:31.566Z",
-      "commit": "b1dcabce1ba8adf828f0c2a9b6103f46ff26e244"
+      "updatedAt": "2026-11-20T16:18:27.755Z",
+      "commit": "eadf1e19321142315acb7b8c813e2496d4679c0d"
     },
     "i-have-adhd": {
       "source": "ayghri/i-have-adhd",
@@ -763,10 +764,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/kendrick/skills.git",
       "skillPath": "work-wave/SKILL.md",
-      "skillFolderHash": "91d0b30c815caaffd9a01eb07dca6b2d68e0316d",
+      "skillFolderHash": "378157a597d08740798fb32f89c5fcfd48f7fedf",
       "installedAt": "2026-09-24T21:07:13.811Z",
-      "updatedAt": "2026-11-18T15:36:32.126Z",
-      "commit": "b1dcabce1ba8adf828f0c2a9b6103f46ff26e244"
+      "updatedAt": "2026-11-20T16:18:28.172Z",
+      "commit": "eadf1e19321142315acb7b8c813e2496d4679c0d"
     },
     "design-control-loop": {
       "source": "humanlayer/skills",
@@ -809,11 +810,11 @@
       "source": "kendrick/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/kendrick/skills.git",
-      "commit": "a2d11521860f0fe43ebe5b4c922e83f196bf935a",
+      "commit": "eadf1e19321142315acb7b8c813e2496d4679c0d",
       "skillPath": "memory-index/SKILL.md",
-      "skillFolderHash": "3810883c2bbc297974a758e55113e1bb5708ee0b",
+      "skillFolderHash": "02ef3206470068f23b62a0b906101804dd5a5425",
       "installedAt": "2026-11-16T16:14:20.019Z",
-      "updatedAt": "2026-11-16T16:14:20.019Z"
+      "updatedAt": "2026-11-20T16:18:28.559Z"
     }
   },
   "dismissed": {

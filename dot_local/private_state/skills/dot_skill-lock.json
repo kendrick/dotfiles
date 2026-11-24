@@ -274,9 +274,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
       "skillPath": "skills/web-design-guidelines/SKILL.md",
-      "skillFolderHash": "3116f3e62dbd02b44a598b1aa690d2a8938e8f89",
+      "skillFolderHash": "8ff770c9b25b9fdb5a97503fc98d86b723813031",
       "installedAt": "2026-06-10T04:45:25.794Z",
-      "updatedAt": "2026-06-10T04:45:25.794Z"
+      "updatedAt": "2026-11-23T23:11:53.464Z",
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb"
     },
     "accessibility": {
       "source": "addyosmani/web-quality-skills",
@@ -523,10 +524,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/kendrick/skills.git",
       "skillPath": "inbox-to-memory/SKILL.md",
-      "skillFolderHash": "cd7da2abd6a6accc4d1151b2deba2886884538c6",
+      "skillFolderHash": "772508247537e3dfa6ace033c52ccb020860d703",
       "installedAt": "2026-07-10T21:06:31.566Z",
-      "updatedAt": "2026-11-20T16:18:27.207Z",
-      "commit": "eadf1e19321142315acb7b8c813e2496d4679c0d"
+      "updatedAt": "2026-11-23T23:11:55.123Z",
+      "commit": "0225892cd4db8d36a15bf385036afdb84a4dc36c"
     },
     "readme-coauthorship": {
       "source": "kendrick/skills",
@@ -551,18 +552,20 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/kendrick/skills.git",
       "skillPath": "file-issue/SKILL.md",
-      "skillFolderHash": "279ad206dd1429ef5c97260aee7c9e409aab3e28",
+      "skillFolderHash": "34df6c4f68d80597e14b1ba292c2833e309825be",
       "installedAt": "2026-08-06T20:51:41.803Z",
-      "updatedAt": "2026-10-29T21:59:15.060Z"
+      "updatedAt": "2026-11-23T23:11:55.732Z",
+      "commit": "0225892cd4db8d36a15bf385036afdb84a4dc36c"
     },
     "adversarial-review": {
       "source": "kendrick/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/kendrick/skills.git",
       "skillPath": "adversarial-review/SKILL.md",
-      "skillFolderHash": "706572e2ca2d31ee343ab4935489073eb7efb00b",
+      "skillFolderHash": "51a444d58abc0806aa93cc719bdb9fde4aea27c1",
       "installedAt": "2026-08-20T17:19:36.495Z",
-      "updatedAt": "2026-10-23T21:24:33.119Z"
+      "updatedAt": "2026-11-23T23:11:56.321Z",
+      "commit": "0225892cd4db8d36a15bf385036afdb84a4dc36c"
     },
     "technical-writing": {
       "source": "kendrick/skills",
@@ -606,10 +609,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/cathrynlavery/diagram-design.git",
       "skillPath": "skills/diagram-design/SKILL.md",
-      "skillFolderHash": "ed58ce288b23b5fc2f26b57e91c794088cc557bd",
+      "skillFolderHash": "c3459c1167a9e09c5e983d255d5a28928b4983d0",
       "installedAt": "2026-09-01T15:52:28.176Z",
-      "updatedAt": "2026-11-20T16:18:38.481Z",
-      "commit": "d74d8c2d0c78a9e1efd43137f6a9a51182a8b5f0"
+      "updatedAt": "2026-11-23T23:12:10.814Z",
+      "commit": "0eeda75a708f419560d5e032693618bb9954f17b"
     },
     "ask-matt": {
       "source": "mattpocock/skills",
@@ -717,10 +720,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/kendrick/skills.git",
       "skillPath": "divvy-up/SKILL.md",
-      "skillFolderHash": "3856912aa229cca8bca31f4d373ca862c53f26bc",
+      "skillFolderHash": "1f7193963f57a93d2d5adeb07abe67d6cf1fff7f",
       "installedAt": "2026-09-02T02:46:12.250Z",
-      "updatedAt": "2026-11-18T15:36:30.816Z",
-      "commit": "b1dcabce1ba8adf828f0c2a9b6103f46ff26e244"
+      "updatedAt": "2026-11-23T23:11:56.776Z",
+      "commit": "0225892cd4db8d36a15bf385036afdb84a4dc36c"
     },
     "jira-refine": {
       "source": "kendrick/skills",
@@ -745,10 +748,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/kendrick/skills.git",
       "skillPath": "work-issue/SKILL.md",
-      "skillFolderHash": "1d0e01efa4fda139ed7d01fdcee370da7ba05157",
+      "skillFolderHash": "f19e2be5be7e8a823662f1550731a6628faef545",
       "installedAt": "2026-09-18T01:38:20.355Z",
-      "updatedAt": "2026-11-20T16:18:27.755Z",
-      "commit": "eadf1e19321142315acb7b8c813e2496d4679c0d"
+      "updatedAt": "2026-11-23T23:11:57.528Z",
+      "commit": "0225892cd4db8d36a15bf385036afdb84a4dc36c"
     },
     "i-have-adhd": {
       "source": "ayghri/i-have-adhd",
@@ -764,10 +767,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/kendrick/skills.git",
       "skillPath": "work-wave/SKILL.md",
-      "skillFolderHash": "378157a597d08740798fb32f89c5fcfd48f7fedf",
+      "skillFolderHash": "9a6f58b5bec7a84cd2b4e2db47f0cb3177a1d264",
       "installedAt": "2026-09-24T21:07:13.811Z",
-      "updatedAt": "2026-11-20T16:18:28.172Z",
-      "commit": "eadf1e19321142315acb7b8c813e2496d4679c0d"
+      "updatedAt": "2026-11-23T23:11:58.218Z",
+      "commit": "0225892cd4db8d36a15bf385036afdb84a4dc36c"
     },
     "design-control-loop": {
       "source": "humanlayer/skills",
@@ -810,11 +813,11 @@
       "source": "kendrick/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/kendrick/skills.git",
-      "commit": "eadf1e19321142315acb7b8c813e2496d4679c0d",
+      "commit": "0225892cd4db8d36a15bf385036afdb84a4dc36c",
       "skillPath": "memory-index/SKILL.md",
-      "skillFolderHash": "02ef3206470068f23b62a0b906101804dd5a5425",
+      "skillFolderHash": "2d2b877ca83e6df99d6fbe43c8fd77afc62e2c8f",
       "installedAt": "2026-11-16T16:14:20.019Z",
-      "updatedAt": "2026-11-20T16:18:28.559Z"
+      "updatedAt": "2026-11-23T23:11:58.749Z"
     }
   },
   "dismissed": {

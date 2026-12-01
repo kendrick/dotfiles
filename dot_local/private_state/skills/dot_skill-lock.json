@@ -110,15 +110,6 @@
       "installedAt": "2026-05-28T03:08:19.179Z",
       "updatedAt": "2026-07-01T23:21:27.693Z"
     },
-    "playwright-skill": {
-      "source": "testdino-hq/playwright-skill",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/testdino-hq/playwright-skill.git",
-      "skillPath": "SKILL.md",
-      "skillFolderHash": "400e4256cd22669ad69c18d31d3e5541e4e1c2a3",
-      "installedAt": "2026-05-28T03:09:27.290Z",
-      "updatedAt": "2026-09-08T16:24:06.661Z"
-    },
     "d3-viz": {
       "source": "chrisvoncsefalvay/claude-d3js-skill",
       "sourceType": "github",
@@ -182,10 +173,10 @@
       "sourceUrl": "https://github.com/pbakaus/impeccable.git",
       "ref": "main",
       "skillPath": ".claude/skills/impeccable/SKILL.md",
-      "skillFolderHash": "54847e1e891cecd8d1e7e54ce2002fe5a7c27d3a",
+      "skillFolderHash": "3db93d690cc0194839a556dfd3e9b165df4413dc",
       "installedAt": "2026-05-28T22:41:05.138Z",
-      "updatedAt": "2026-11-20T16:18:26.021Z",
-      "commit": "b49177d32788f2dc585c42831d845dacf1ebed2c"
+      "updatedAt": "2026-12-01T16:32:46.644Z",
+      "commit": "be9e2608003a9eb5248ce021c92789c014fd3360"
     },
     "doc-coauthoring": {
       "source": "anthropics/skills",
@@ -202,9 +193,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/kepano/obsidian-skills.git",
       "skillPath": "plugins/obsidian/skills/defuddle/SKILL.md",
-      "skillFolderHash": "69e781a19e8807f5d037723f1f994cfbe19573ff",
+      "skillFolderHash": "e9030ba14bbab9a6607160ef81c9cc4caff68acd",
       "installedAt": "2026-06-10T02:25:17.940Z",
-      "updatedAt": "2026-11-11T19:57:54.409Z"
+      "updatedAt": "2026-12-01T16:32:46.807Z",
+      "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d"
     },
     "json-canvas": {
       "source": "kepano/obsidian-skills",
@@ -414,9 +406,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "skillPath": "skills/engineering/implement/SKILL.md",
-      "skillFolderHash": "4804b466ab26c9b9d8d42917547db133d1f20a9f",
+      "skillFolderHash": "40ddffb52da65368e3377acaa3fbc7b5683dc304",
       "installedAt": "2026-07-09T17:31:36.157Z",
-      "updatedAt": "2026-10-08T16:48:31.374Z"
+      "updatedAt": "2026-12-01T16:32:47.039Z",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
     },
     "prototype": {
       "source": "mattpocock/skills",
@@ -461,9 +454,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "skillPath": "skills/engineering/to-tickets/SKILL.md",
-      "skillFolderHash": "2dee20ad722a31c04ededf9f2d83842473573045",
+      "skillFolderHash": "bf9012dd0781987ec693a52e3820f0dffc954824",
       "installedAt": "2026-07-09T17:31:36.207Z",
-      "updatedAt": "2026-10-08T16:48:34.276Z"
+      "updatedAt": "2026-12-01T16:32:47.292Z",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
     },
     "wayfinder": {
       "source": "mattpocock/skills",
@@ -524,10 +518,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/kendrick/skills.git",
       "skillPath": "inbox-to-memory/SKILL.md",
-      "skillFolderHash": "772508247537e3dfa6ace033c52ccb020860d703",
+      "skillFolderHash": "92b0a8020d69505a326c508468b66faf5073635a",
       "installedAt": "2026-07-10T21:06:31.566Z",
-      "updatedAt": "2026-11-23T23:11:55.123Z",
-      "commit": "0225892cd4db8d36a15bf385036afdb84a4dc36c"
+      "updatedAt": "2026-12-01T16:32:49.595Z",
+      "commit": "3ed799d23d268cd48395c6e44bcdab78a626e6a1"
     },
     "readme-coauthorship": {
       "source": "kendrick/skills",
@@ -552,48 +546,50 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/kendrick/skills.git",
       "skillPath": "file-issue/SKILL.md",
-      "skillFolderHash": "34df6c4f68d80597e14b1ba292c2833e309825be",
+      "skillFolderHash": "a8e4842c342f071d1dde9b6bdab46e71cf44b6b8",
       "installedAt": "2026-08-06T20:51:41.803Z",
-      "updatedAt": "2026-11-23T23:11:55.732Z",
-      "commit": "0225892cd4db8d36a15bf385036afdb84a4dc36c"
+      "updatedAt": "2026-12-01T16:32:50.225Z",
+      "commit": "3ed799d23d268cd48395c6e44bcdab78a626e6a1"
     },
     "adversarial-review": {
       "source": "kendrick/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/kendrick/skills.git",
       "skillPath": "adversarial-review/SKILL.md",
-      "skillFolderHash": "51a444d58abc0806aa93cc719bdb9fde4aea27c1",
+      "skillFolderHash": "1ec22e5a7a6381b7298ea7d1c6dad3d11f873469",
       "installedAt": "2026-08-20T17:19:36.495Z",
-      "updatedAt": "2026-11-23T23:11:56.321Z",
-      "commit": "0225892cd4db8d36a15bf385036afdb84a4dc36c"
+      "updatedAt": "2026-12-01T16:32:50.847Z",
+      "commit": "3ed799d23d268cd48395c6e44bcdab78a626e6a1"
     },
     "technical-writing": {
       "source": "kendrick/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/kendrick/skills.git",
       "skillPath": "technical-writing/SKILL.md",
-      "skillFolderHash": "809544b99342fe982181f822a633a7251cd1acf6",
+      "skillFolderHash": "a49be543f5cb669246bba7fcff0e5ddd5fd52b6d",
       "installedAt": "2026-08-20T17:19:36.512Z",
-      "updatedAt": "2026-11-18T15:36:30.393Z",
-      "commit": "b1dcabce1ba8adf828f0c2a9b6103f46ff26e244"
+      "updatedAt": "2026-12-01T16:32:51.398Z",
+      "commit": "3ed799d23d268cd48395c6e44bcdab78a626e6a1"
     },
     "jd-audit": {
       "source": "kendrick/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/kendrick/skills.git",
       "skillPath": "jd-audit/SKILL.md",
-      "skillFolderHash": "7ec48443076f687391fcd31b2966ad47bf01eb2e",
+      "skillFolderHash": "48378b8069920277cdc26570a786c6c02f445629",
       "installedAt": "2026-08-23T00:16:19.802Z",
-      "updatedAt": "2026-09-01T01:58:09.601Z"
+      "updatedAt": "2026-12-01T16:32:51.971Z",
+      "commit": "3ed799d23d268cd48395c6e44bcdab78a626e6a1"
     },
     "jd-file": {
       "source": "kendrick/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/kendrick/skills.git",
       "skillPath": "jd-file/SKILL.md",
-      "skillFolderHash": "dadf79cd1756a4504c297cb49b8860ab56568897",
+      "skillFolderHash": "26257ecb4643289b1695eef5c86ed6b373ff4e9a",
       "installedAt": "2026-08-23T00:16:19.822Z",
-      "updatedAt": "2026-09-01T01:58:11.929Z"
+      "updatedAt": "2026-12-01T16:32:52.761Z",
+      "commit": "3ed799d23d268cd48395c6e44bcdab78a626e6a1"
     },
     "eli5": {
       "source": "kendrick/skills",
@@ -609,10 +605,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/cathrynlavery/diagram-design.git",
       "skillPath": "skills/diagram-design/SKILL.md",
-      "skillFolderHash": "c3459c1167a9e09c5e983d255d5a28928b4983d0",
+      "skillFolderHash": "789c3c226d7591587ce272a2715b60f28f1e0f8b",
       "installedAt": "2026-09-01T15:52:28.176Z",
-      "updatedAt": "2026-11-23T23:12:10.814Z",
-      "commit": "0eeda75a708f419560d5e032693618bb9954f17b"
+      "updatedAt": "2026-12-01T16:33:05.973Z",
+      "commit": "8007a1d6b5c758f6c7eeb41e2aa0950e969bc0f9"
     },
     "ask-matt": {
       "source": "mattpocock/skills",
@@ -628,9 +624,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "skillPath": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
-      "skillFolderHash": "b644b684781fd5baae57f6be000a180a4d4448d7",
+      "skillFolderHash": "edea9f8e67fbcf585ec0f84af6bc9b9f2eadd83f",
       "installedAt": "2026-09-01T21:54:29.437Z",
-      "updatedAt": "2026-10-27T23:59:41.823Z"
+      "updatedAt": "2026-12-01T16:32:47.669Z",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
     },
     "to-questionnaire": {
       "source": "mattpocock/skills",
@@ -675,9 +672,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "skillPath": "skills/engineering/domain-modeling/SKILL.md",
-      "skillFolderHash": "ea30ee454ba264543dbe40737973b1a5afb9f0e6",
+      "skillFolderHash": "e6ad07cda2c7debcb9cdcf796d6101898b4eb158",
       "installedAt": "2026-09-01T21:54:29.662Z",
-      "updatedAt": "2026-09-30T03:21:52.950Z"
+      "updatedAt": "2026-12-01T16:32:47.924Z",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
     },
     "codebase-design": {
       "source": "mattpocock/skills",
@@ -720,19 +718,20 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/kendrick/skills.git",
       "skillPath": "divvy-up/SKILL.md",
-      "skillFolderHash": "1f7193963f57a93d2d5adeb07abe67d6cf1fff7f",
+      "skillFolderHash": "68f457abadb929223886c43869469a67030cbdf9",
       "installedAt": "2026-09-02T02:46:12.250Z",
-      "updatedAt": "2026-11-23T23:11:56.776Z",
-      "commit": "0225892cd4db8d36a15bf385036afdb84a4dc36c"
+      "updatedAt": "2026-12-01T16:32:53.266Z",
+      "commit": "3ed799d23d268cd48395c6e44bcdab78a626e6a1"
     },
     "jira-refine": {
       "source": "kendrick/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/kendrick/skills.git",
       "skillPath": "jira-refine/SKILL.md",
-      "skillFolderHash": "39a6dec29e14c59529e870b7939060a9049f7b04",
+      "skillFolderHash": "d5bfdf970313ee8e4eb402bf7a799e0496bc68b2",
       "installedAt": "2026-09-08T16:23:49.533Z",
-      "updatedAt": "2026-10-29T21:59:21.814Z"
+      "updatedAt": "2026-12-01T16:32:53.826Z",
+      "commit": "3ed799d23d268cd48395c6e44bcdab78a626e6a1"
     },
     "herdr": {
       "source": "herdrdev/herdr",
@@ -748,10 +747,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/kendrick/skills.git",
       "skillPath": "work-issue/SKILL.md",
-      "skillFolderHash": "f19e2be5be7e8a823662f1550731a6628faef545",
+      "skillFolderHash": "3e74e76e30e22b31dde88bcbeb5a8de41d953a9a",
       "installedAt": "2026-09-18T01:38:20.355Z",
-      "updatedAt": "2026-11-23T23:11:57.528Z",
-      "commit": "0225892cd4db8d36a15bf385036afdb84a4dc36c"
+      "updatedAt": "2026-12-01T16:32:54.642Z",
+      "commit": "3ed799d23d268cd48395c6e44bcdab78a626e6a1"
     },
     "i-have-adhd": {
       "source": "ayghri/i-have-adhd",
@@ -767,10 +766,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/kendrick/skills.git",
       "skillPath": "work-wave/SKILL.md",
-      "skillFolderHash": "9a6f58b5bec7a84cd2b4e2db47f0cb3177a1d264",
+      "skillFolderHash": "536a9e1823cceade655e1e693102b40938184348",
       "installedAt": "2026-09-24T21:07:13.811Z",
-      "updatedAt": "2026-11-23T23:11:58.218Z",
-      "commit": "0225892cd4db8d36a15bf385036afdb84a4dc36c"
+      "updatedAt": "2026-12-01T16:32:55.369Z",
+      "commit": "3ed799d23d268cd48395c6e44bcdab78a626e6a1"
     },
     "design-control-loop": {
       "source": "humanlayer/skills",
@@ -813,11 +812,81 @@
       "source": "kendrick/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/kendrick/skills.git",
-      "commit": "0225892cd4db8d36a15bf385036afdb84a4dc36c",
+      "commit": "3ed799d23d268cd48395c6e44bcdab78a626e6a1",
       "skillPath": "memory-index/SKILL.md",
-      "skillFolderHash": "2d2b877ca83e6df99d6fbe43c8fd77afc62e2c8f",
+      "skillFolderHash": "a41216084480587255910f89a27b894e1ee595a1",
       "installedAt": "2026-11-16T16:14:20.019Z",
-      "updatedAt": "2026-11-23T23:11:58.749Z"
+      "updatedAt": "2026-12-01T16:32:55.758Z"
+    },
+    "playwright-ci": {
+      "source": "testdino-hq/playwright-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/testdino-hq/playwright-skill.git",
+      "commit": "301af1e4f068147251832e9c8c85935c1a23d46a",
+      "skillPath": "ci/SKILL.md",
+      "skillFolderHash": "141d48ac55ae827e4ea8c38117dd1de47afec2c8",
+      "installedAt": "2026-12-01T16:33:53.975Z",
+      "updatedAt": "2026-12-01T16:33:53.975Z"
+    },
+    "playwright-cli": {
+      "source": "testdino-hq/playwright-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/testdino-hq/playwright-skill.git",
+      "commit": "301af1e4f068147251832e9c8c85935c1a23d46a",
+      "skillPath": "playwright-cli/SKILL.md",
+      "skillFolderHash": "f090e7f2a50d52cb00eaddad09fb2ed914badcb5",
+      "installedAt": "2026-12-01T16:33:53.986Z",
+      "updatedAt": "2026-12-01T16:33:53.986Z"
+    },
+    "playwright-core": {
+      "source": "testdino-hq/playwright-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/testdino-hq/playwright-skill.git",
+      "commit": "301af1e4f068147251832e9c8c85935c1a23d46a",
+      "skillPath": "core/SKILL.md",
+      "skillFolderHash": "f8310c6ae2da9cb0cef530a715ce1231e386dee1",
+      "installedAt": "2026-12-01T16:33:53.995Z",
+      "updatedAt": "2026-12-01T16:33:53.995Z"
+    },
+    "playwright-frontend": {
+      "source": "testdino-hq/playwright-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/testdino-hq/playwright-skill.git",
+      "commit": "301af1e4f068147251832e9c8c85935c1a23d46a",
+      "skillPath": "frontend/SKILL.md",
+      "skillFolderHash": "3e90eb07a208b6feaf1ee5974eec45006ae0324e",
+      "installedAt": "2026-12-01T16:33:54.003Z",
+      "updatedAt": "2026-12-01T16:33:54.003Z"
+    },
+    "playwright-migration": {
+      "source": "testdino-hq/playwright-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/testdino-hq/playwright-skill.git",
+      "commit": "301af1e4f068147251832e9c8c85935c1a23d46a",
+      "skillPath": "migration/SKILL.md",
+      "skillFolderHash": "443da45c78aa901ed97d23bd3bf44baf4ca77a23",
+      "installedAt": "2026-12-01T16:33:54.010Z",
+      "updatedAt": "2026-12-01T16:33:54.010Z"
+    },
+    "playwright-pom": {
+      "source": "testdino-hq/playwright-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/testdino-hq/playwright-skill.git",
+      "commit": "301af1e4f068147251832e9c8c85935c1a23d46a",
+      "skillPath": "pom/SKILL.md",
+      "skillFolderHash": "d09b6a981bbf4983192b73f417c7a2951aa42a52",
+      "installedAt": "2026-12-01T16:33:54.017Z",
+      "updatedAt": "2026-12-01T16:33:54.017Z"
+    },
+    "playwright-qa": {
+      "source": "testdino-hq/playwright-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/testdino-hq/playwright-skill.git",
+      "commit": "301af1e4f068147251832e9c8c85935c1a23d46a",
+      "skillPath": "qa/SKILL.md",
+      "skillFolderHash": "d118ee2d76cd1a84783402c03e163b3a7808f8cf",
+      "installedAt": "2026-12-01T16:33:54.024Z",
+      "updatedAt": "2026-12-01T16:33:54.024Z"
     }
   },
   "dismissed": {

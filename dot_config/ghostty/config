@@ -12,7 +12,6 @@ shell-integration-features = no-cursor
 keybind = shift+enter=text:\x1b\r
 # Left Option sends alt so herdr's alt+j/alt+k agent keys arrive; right Option still types ∆, ˚ and friends.
 macos-option-as-alt = left
-config-file = ?tode/keybinds.ghostty
 
 # >>> herdr-radar font block
 font-codepoint-map = U+E1A0-U+E1BA=Herdr Agent Icons Max

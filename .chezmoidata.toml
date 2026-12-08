@@ -209,4 +209,8 @@ packages = [
 plugins = [
   "hhdebb/herdr-radar",               # feeds the tab-bar block in config.toml
   "furkankly/zoetrope/herdr-plugin",  # backs the furkankly.zoetrope.open keybinding
+  "kryptamine/herdr-auto-title",
+  "devashish2203/herdr-worktrunk",
+  "zenbu-labs/terminal-code/herdr-plugin",              # tode; its build step curls tode.sh/install
+  "alexarthurs/herdr-sidebar/plugins/herdr-sidebar",    # file explorer + git panes
 ]

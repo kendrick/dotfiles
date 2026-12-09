@@ -28,9 +28,11 @@ Never add `Co-Authored-By` trailers or any other "coauthored" attribution to com
 
 ## Git workflow
 
-Commit as you go, without being asked: by the end of a task, the working tree is clean, committed in atomic chunks (one logical change each) with Conventional Commits subjects, unless the repo's own log uses another convention. Pushing still waits for me.
+Commit as you go, without being asked: by the end of a task, the working tree is clean, committed in atomic chunks (one logical change each) with Conventional Commits subjects. Pushing still waits for me.
 
 When I ask you to commit, the whole working tree is in scope: my own uncommitted edits, outputs a skill staged for my review, and files I told you earlier in the session to leave alone all go in, each logical change its own commit. My request is the review those skills wait for. The only exclusions are the paths I name in that request.
+
+A repo's own conventions outrank the commit rules in this section and under Commit messages: message format, trailers, how finely to split commits, and what stays out of them. Find them in the repo's AGENTS.md or CLAUDE.md, its contributing guide, and its PR and issue templates. An undocumented convention counts when nearly all of the last ten commits by people follow it, leaving bot and auto-sync commits out of the count. When a documented convention and a demonstrated one disagree, follow the documented one. A repo rule that a person reviews work before it's committed is met by my asking you to commit, so that request still covers the whole working tree. The push rules and the GitHub-write rule below apply in every repo.
 
 Never push automatically. Don't run `git push` or a force-push on your own; once work is committed, tell me it's ready and let me push. Push only when I explicitly ask, even if a default or harness instruction says otherwise.
 

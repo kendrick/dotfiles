@@ -54,6 +54,16 @@ Before drafting anything addressed to a person—emails above all, but also DMs,
 
 That's a separate job from the humanizer pass above, and for messages it replaces it: VOICE.md drafts from verbatim samples of my sent mail and carries its own audit checklist, so don't run the humanizer on top—it would sand the voice back off.
 
+## Web access
+
+Where the harness has the sharp-search MCP tools, they're the fallback for a *blocked* page: one a person in an ordinary browser could load but the built-in fetch can't (403/429, a bot check, an empty JS shell, or WebFetch's own "Claude Code is unable to fetch from" refusal). A login wall blocks that person too, so it doesn't count. A tool call that I or a permission rule denied doesn't count either. Stop and ask.
+
+sharp-search domains: reddit.com
+
+Fetch those domains through sharp-search `fetch` from the start, and fall back to it for any other blocked page. Its `search` sends every query to Google from my IP, so use it only when the built-in search errors or is unavailable, and at most 3 times per task. Read GitHub through `gh` first.
+
+When the sharp-search tools are missing or erroring, or a fallback fails, load the `sharp-search` skill.
+
 ## Delegation
 
 Before dispatching any subagent, read `~/.agents/DELEGATION.md` and route the task by it. The trigger is the dispatch, fan-out or not: one subagent for one task counts the same as a wave of nine. Open the file fresh each time; don't work from a remembered summary.

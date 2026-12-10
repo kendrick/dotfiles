@@ -1,0 +1,13 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "sharp-search": {
+        "type": "local",
+        "command": ["docker", "run", "-i", "--rm", "--pull=missing", "ghcr.io/belluxx/sharp-search-mcp"],
+        // Expose the tools directly so the sharp-search skill can name them; Code Mode hides them behind a wrapper.
+        "codemode": false
+      }
+    }
+  }
+}

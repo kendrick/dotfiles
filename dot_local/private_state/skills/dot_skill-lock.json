@@ -50,14 +50,14 @@
       "updatedAt": "2026-06-10T19:41:23.516Z"
     },
     "ask-matt": {
-      "commit": "9169c92c5e536f285f006f878095963b4afc675e",
+      "commit": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
       "installedAt": "2026-09-01T21:54:29.400Z",
-      "skillFolderHash": "b1734482407b989385050967838059194c527f3e",
+      "skillFolderHash": "5335e4c6f4d929dbc85083247dab246859da1f8b",
       "skillPath": "skills/engineering/ask-matt/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-08T23:54:31.367Z"
+      "updatedAt": "2026-12-12T03:51:41.852Z"
     },
     "best-practices": {
       "installedAt": "2026-06-10T04:46:33.526Z",
@@ -171,14 +171,14 @@
       "updatedAt": "2026-10-08T16:48:28.309Z"
     },
     "diagram-design": {
-      "commit": "008ef50e3bedcb71f3579a7e91c731d2ca7a61b7",
+      "commit": "65ed6104138fe07f21a5dd044241b81fa58d91a3",
       "installedAt": "2026-09-01T15:52:28.176Z",
-      "skillFolderHash": "dc80373c446f8207e79675aea8eadf2325661fb8",
+      "skillFolderHash": "61e8f0639dd2c57a512a0b61202780a1e70a8bec",
       "skillPath": "skills/diagram-design/SKILL.md",
       "source": "cathrynlavery/diagram-design",
       "sourceType": "github",
       "sourceUrl": "https://github.com/cathrynlavery/diagram-design.git",
-      "updatedAt": "2026-12-08T23:54:57.477Z"
+      "updatedAt": "2026-12-12T03:51:57.104Z"
     },
     "dispatching-parallel-agents": {
       "installedAt": "2026-05-28T03:23:25.420Z",
@@ -287,14 +287,14 @@
       "updatedAt": "2026-06-26T17:47:07.291Z"
     },
     "gpt-image-bridge": {
-      "commit": "5c49f1a36d91ba411b5cec96859cd0a3f0a5c2dc",
+      "commit": "7ab9d359cdd2759a463a7a0e6e7431f869642642",
       "installedAt": "2026-12-04T17:31:38.214Z",
-      "skillFolderHash": "c933379bddaaa852322cc9b722b53294eb518170",
+      "skillFolderHash": "a42753d64571377695009e3ce5af256dac9a1546",
       "skillPath": "skills/gpt-image-bridge/SKILL.md",
       "source": "oakplank/gpt-image-bridge",
       "sourceType": "github",
       "sourceUrl": "https://github.com/oakplank/gpt-image-bridge.git",
-      "updatedAt": "2026-12-04T17:31:38.214Z"
+      "updatedAt": "2026-12-12T03:51:57.869Z"
     },
     "grill-me": {
       "installedAt": "2026-07-09T17:31:36.109Z",
@@ -317,14 +317,14 @@
       "updatedAt": "2026-09-01T21:54:29.644Z"
     },
     "grilling": {
-      "commit": "9169c92c5e536f285f006f878095963b4afc675e",
+      "commit": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
       "installedAt": "2026-07-09T17:31:36.135Z",
-      "skillFolderHash": "cc8ff87b358cf0330007c7538574bc274154869a",
+      "skillFolderHash": "0c1baffd5df8c711b6cb2c68948d671fbfa745fb",
       "skillPath": "skills/productivity/grilling/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-08T23:54:36.250Z"
+      "updatedAt": "2026-12-12T03:51:42.798Z"
     },
     "handoff": {
       "installedAt": "2026-07-27T17:29:02.387Z",
@@ -366,15 +366,15 @@
       "updatedAt": "2026-12-08T23:55:01.211Z"
     },
     "impeccable": {
-      "commit": "ecf7424fc08556a0f51dd58c92332def5bd6d68c",
+      "commit": "b1f13fb119aae2a19c84545bc2f57d71c6cd2a20",
       "installedAt": "2026-05-28T22:41:05.138Z",
       "ref": "main",
-      "skillFolderHash": "85712da24d2f971dc12c8ee683ff518527e4f742",
+      "skillFolderHash": "8d1c208e5dbb61d215d6b48861b9d4b813213cc1",
       "skillPath": ".claude/skills/impeccable/SKILL.md",
       "source": "pbakaus/impeccable",
       "sourceType": "github",
       "sourceUrl": "https://github.com/pbakaus/impeccable.git",
-      "updatedAt": "2026-12-08T23:55:04.603Z"
+      "updatedAt": "2026-12-12T03:52:02.660Z"
     },
     "implement": {
       "commit": "9169c92c5e536f285f006f878095963b4afc675e",
@@ -541,64 +541,64 @@
       "updatedAt": "2026-08-25T02:35:09.151Z"
     },
     "playwright-ci": {
-      "commit": "301af1e4f068147251832e9c8c85935c1a23d46a",
+      "commit": "0560e624476a14b9e5de2a25ebc71a22cdc8a3fc",
       "installedAt": "2026-12-01T16:33:53.975Z",
-      "skillFolderHash": "141d48ac55ae827e4ea8c38117dd1de47afec2c8",
+      "skillFolderHash": "a27a45eba0be01ed5ae3905bc8aa1c11277f126a",
       "skillPath": "ci/SKILL.md",
       "source": "testdino-hq/playwright-skill",
       "sourceType": "github",
       "sourceUrl": "https://github.com/testdino-hq/playwright-skill.git",
-      "updatedAt": "2026-12-01T16:33:53.975Z"
+      "updatedAt": "2026-12-12T03:53:15.645Z"
     },
     "playwright-cli": {
-      "commit": "301af1e4f068147251832e9c8c85935c1a23d46a",
+      "commit": "0560e624476a14b9e5de2a25ebc71a22cdc8a3fc",
       "installedAt": "2026-12-01T16:33:53.986Z",
-      "skillFolderHash": "f090e7f2a50d52cb00eaddad09fb2ed914badcb5",
+      "skillFolderHash": "ccd952eaa18df05032490747d6a5ab3d8eeb610b",
       "skillPath": "playwright-cli/SKILL.md",
       "source": "testdino-hq/playwright-skill",
       "sourceType": "github",
       "sourceUrl": "https://github.com/testdino-hq/playwright-skill.git",
-      "updatedAt": "2026-12-01T16:33:53.986Z"
+      "updatedAt": "2026-12-12T03:53:18.644Z"
     },
     "playwright-core": {
-      "commit": "301af1e4f068147251832e9c8c85935c1a23d46a",
+      "commit": "0560e624476a14b9e5de2a25ebc71a22cdc8a3fc",
       "installedAt": "2026-12-01T16:33:53.995Z",
-      "skillFolderHash": "f8310c6ae2da9cb0cef530a715ce1231e386dee1",
+      "skillFolderHash": "0f514168674a0713dde47ecf6b0e74e5f0632129",
       "skillPath": "core/SKILL.md",
       "source": "testdino-hq/playwright-skill",
       "sourceType": "github",
       "sourceUrl": "https://github.com/testdino-hq/playwright-skill.git",
-      "updatedAt": "2026-12-01T16:33:53.995Z"
+      "updatedAt": "2026-12-12T03:53:21.255Z"
     },
     "playwright-frontend": {
-      "commit": "301af1e4f068147251832e9c8c85935c1a23d46a",
+      "commit": "0560e624476a14b9e5de2a25ebc71a22cdc8a3fc",
       "installedAt": "2026-12-01T16:33:54.003Z",
-      "skillFolderHash": "3e90eb07a208b6feaf1ee5974eec45006ae0324e",
+      "skillFolderHash": "711feebfc3f0144fd203802e87adec1297f47d29",
       "skillPath": "frontend/SKILL.md",
       "source": "testdino-hq/playwright-skill",
       "sourceType": "github",
       "sourceUrl": "https://github.com/testdino-hq/playwright-skill.git",
-      "updatedAt": "2026-12-01T16:33:54.003Z"
+      "updatedAt": "2026-12-12T03:53:21.435Z"
     },
     "playwright-migration": {
-      "commit": "301af1e4f068147251832e9c8c85935c1a23d46a",
+      "commit": "0560e624476a14b9e5de2a25ebc71a22cdc8a3fc",
       "installedAt": "2026-12-01T16:33:54.010Z",
-      "skillFolderHash": "443da45c78aa901ed97d23bd3bf44baf4ca77a23",
+      "skillFolderHash": "e984ac96da00cf421e7b752d925f2e774629fe9e",
       "skillPath": "migration/SKILL.md",
       "source": "testdino-hq/playwright-skill",
       "sourceType": "github",
       "sourceUrl": "https://github.com/testdino-hq/playwright-skill.git",
-      "updatedAt": "2026-12-01T16:33:54.010Z"
+      "updatedAt": "2026-12-12T03:53:21.616Z"
     },
     "playwright-pom": {
-      "commit": "301af1e4f068147251832e9c8c85935c1a23d46a",
+      "commit": "0560e624476a14b9e5de2a25ebc71a22cdc8a3fc",
       "installedAt": "2026-12-01T16:33:54.017Z",
-      "skillFolderHash": "d09b6a981bbf4983192b73f417c7a2951aa42a52",
+      "skillFolderHash": "9b95a1359155e0aa8c7718d365b7d2bd2d001bcb",
       "skillPath": "pom/SKILL.md",
       "source": "testdino-hq/playwright-skill",
       "sourceType": "github",
       "sourceUrl": "https://github.com/testdino-hq/playwright-skill.git",
-      "updatedAt": "2026-12-01T16:33:54.017Z"
+      "updatedAt": "2026-12-12T03:53:21.822Z"
     },
     "playwright-qa": {
       "commit": "301af1e4f068147251832e9c8c85935c1a23d46a",
@@ -679,32 +679,35 @@
       "updatedAt": "2026-06-10T19:41:23.546Z"
     },
     "subagent-driven-development": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "installedAt": "2026-05-28T03:15:48.151Z",
       "ref": "main",
-      "skillFolderHash": "c04a61186680d4cfc6784136d0421cd4abcfb40c",
+      "skillFolderHash": "0df4bd2ca8e026ca062d1a64d3c0ba5e545472e2",
       "skillPath": "skills/subagent-driven-development/SKILL.md",
       "source": "obra/superpowers",
       "sourceType": "github",
       "sourceUrl": "https://github.com/obra/superpowers.git",
-      "updatedAt": "2026-11-04T04:00:02.540Z"
+      "updatedAt": "2026-12-12T03:51:57.684Z"
     },
     "systematic-debugging": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "installedAt": "2026-05-27T13:10:06.834Z",
-      "skillFolderHash": "774f23e27e35cb0a89ede39156e7b079fbb84190",
+      "skillFolderHash": "3b1676fa82dd5df1bf484191646c6a80274ff1be",
       "skillPath": "skills/systematic-debugging/SKILL.md",
       "source": "obra/superpowers",
       "sourceType": "github",
       "sourceUrl": "https://github.com/obra/superpowers.git",
-      "updatedAt": "2026-11-04T04:00:01.988Z"
+      "updatedAt": "2026-12-12T03:53:26.124Z"
     },
     "tdd": {
+      "commit": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
       "installedAt": "2026-07-09T17:31:36.185Z",
-      "skillFolderHash": "667dbdd00c09d0e2189e082986e6a4d61a67c2a6",
+      "skillFolderHash": "c1721392e602fd19c205036c1e79a375ffca7690",
       "skillPath": "skills/engineering/tdd/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-10-08T16:48:32.633Z"
+      "updatedAt": "2026-12-12T03:51:43.042Z"
     },
     "teach": {
       "commit": "9169c92c5e536f285f006f878095963b4afc675e",
@@ -776,31 +779,34 @@
       "updatedAt": "2026-09-30T03:21:51.395Z"
     },
     "vercel-composition-patterns": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
       "installedAt": "2026-06-10T04:45:25.776Z",
-      "skillFolderHash": "bf90d0a4b83ea054653350f9c67f6de235d3a368",
+      "skillFolderHash": "e55d99229b270a9a9ae203937ae20fc0868db07f",
       "skillPath": "skills/composition-patterns/SKILL.md",
       "source": "vercel-labs/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
-      "updatedAt": "2026-06-10T04:45:25.776Z"
+      "updatedAt": "2026-12-12T03:53:26.437Z"
     },
     "vercel-react-best-practices": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
       "installedAt": "2026-06-10T04:45:25.783Z",
-      "skillFolderHash": "343db72180d05814949fef7d46be96b5c6ee86b3",
+      "skillFolderHash": "a77b7afc12ff3069c9742c7e821e03657c1ebd39",
       "skillPath": "skills/react-best-practices/SKILL.md",
       "source": "vercel-labs/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
-      "updatedAt": "2026-06-10T04:45:25.783Z"
+      "updatedAt": "2026-12-12T03:53:27.906Z"
     },
     "vercel-react-view-transitions": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
       "installedAt": "2026-06-10T04:45:25.788Z",
-      "skillFolderHash": "b490379f71eee822cf207605ce4fceaff6e10330",
+      "skillFolderHash": "05dd9148a0484dc2333d85a9fbf2451f5e88a00f",
       "skillPath": "skills/react-view-transitions/SKILL.md",
       "source": "vercel-labs/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
-      "updatedAt": "2026-10-27T23:59:40.174Z"
+      "updatedAt": "2026-12-12T03:53:28.137Z"
     },
     "verification-before-completion": {
       "installedAt": "2026-05-28T03:13:13.919Z",
@@ -871,14 +877,14 @@
       "updatedAt": "2026-12-08T23:54:44.670Z"
     },
     "work-issue": {
-      "commit": "3ed799d23d268cd48395c6e44bcdab78a626e6a1",
+      "commit": "0a1d76cef87d0b1681c9ed5196428d1392ca3391",
       "installedAt": "2026-09-18T01:38:20.355Z",
-      "skillFolderHash": "3e74e76e30e22b31dde88bcbeb5a8de41d953a9a",
+      "skillFolderHash": "01fc67416f7191409baae003ccd3d6202cf6346a",
       "skillPath": "work-issue/SKILL.md",
       "source": "kendrick/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/kendrick/skills.git",
-      "updatedAt": "2026-12-01T16:32:54.642Z"
+      "updatedAt": "2026-12-12T03:51:39.848Z"
     },
     "work-wave": {
       "commit": "3ed799d23d268cd48395c6e44bcdab78a626e6a1",

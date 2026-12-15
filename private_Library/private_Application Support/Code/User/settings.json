@@ -57,4 +57,6 @@
 	"chat.disableAIFeatures": true,
 	"editor.fontWeight": "600",
 	"claudeCode.hideOnboarding": true,
+	"editor.lineHeight": 0,
+	"editor.fontSize": 13,
 }

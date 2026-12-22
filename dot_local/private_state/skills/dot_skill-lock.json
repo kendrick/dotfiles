@@ -246,8 +246,8 @@
       "sourceBaseUrl": "https://fframes.studio",
       "sourceType": "well-known",
       "sourceUrl": "https://fframes.studio/.well-known/agent-skills/fframes-video/SKILL.md",
-      "updatedAt": "2026-12-08T23:28:34.857Z",
-      "wellKnownDigest": "sha256:c0db3c9370dceebb5dba5638adb4dd5d0f21020041422791a24cd80cb430371b"
+      "updatedAt": "2026-12-22T03:53:56.771Z",
+      "wellKnownDigest": "sha256:0c34d41dceb22116c0b271b376cb4ced825326bd91ccfd9a21cfa5ef73f31629"
     },
     "file-issue": {
       "commit": "3ed799d23d268cd48395c6e44bcdab78a626e6a1",
@@ -658,15 +658,6 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-12-08T23:54:42.169Z"
-    },
-    "setup-pre-commit": {
-      "installedAt": "2026-07-09T17:31:36.260Z",
-      "skillFolderHash": "5b63f9f665bacc9be04cae51982e9ef1469d6699",
-      "skillPath": "skills/misc/setup-pre-commit/SKILL.md",
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-08-21T00:42:55.685Z"
     },
     "skill-creator": {
       "installedAt": "2026-05-26T17:31:55.710Z",

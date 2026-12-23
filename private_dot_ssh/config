@@ -24,6 +24,15 @@ Host github.com
 	UseKeychain no
 	AddKeysToAgent no
 
+# Bridgestone's Azure DevOps. ~/.config/git/bridgestone rewrites remotes to this alias.
+# IdentitiesOnly matters: the agent also holds ado_rsa and an older bfusa_rsa, and
+# Azure DevOps can reject the connection if ssh offers the wrong key first.
+Host azure_bfusa
+	HostName ssh.dev.azure.com
+	User git
+	IdentityFile ~/.ssh/bfusa_1p.pub
+	IdentitiesOnly yes
+
 # Deploy key for the quantified-claude events repo. Uses the key file directly
 # with no agent, so the unattended launchd render/collect job can push — the
 # 1Password agent below isn't reachable from launchd's context.
